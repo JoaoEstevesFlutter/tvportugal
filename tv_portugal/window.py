@@ -139,6 +139,7 @@ class TvPortugalWindow(Gtk.ApplicationWindow):
 
         menu_model = Gio.Menu()
         menu_model.append(_("Playlist Source…"), "win.playlist-source")
+        menu_model.append(_("Language…"), "win.language")
         if self._mpv_available:
             menu_model.append(_("Use External mpv Player"), "win.toggle-mpv")
         section_help = Gio.Menu()
@@ -398,6 +399,10 @@ class TvPortugalWindow(Gtk.ApplicationWindow):
         action_source = Gio.SimpleAction.new("playlist-source", None)
         action_source.connect("activate", self._on_playlist_source_dialog)
         self.add_action(action_source)
+
+        action_language = Gio.SimpleAction.new("language", None)
+        action_language.connect("activate", self._on_language_dialog)
+        self.add_action(action_language)
 
         action_shortcuts = Gio.SimpleAction.new("shortcuts", None)
         action_shortcuts.connect("activate", self._on_shortcuts_dialog)
@@ -882,6 +887,50 @@ class TvPortugalWindow(Gtk.ApplicationWindow):
             self.config.playlist_url = new_url
             self.config.save()
             self.refresh_playlist()
+
+    def _on_language_dialog(self, _action, _param) -> None:
+        dialog = Gtk.Dialog(
+            title=_("Language"),
+            transient_for=self,
+            flags=Gtk.DialogFlags.MODAL,
+        )
+        dialog.add_button(_("Cancel"), Gtk.ResponseType.CANCEL)
+        dialog.add_button(_("Save"), Gtk.ResponseType.OK)
+        dialog.set_default_response(Gtk.ResponseType.OK)
+        dialog.set_default_size(340, -1)
+
+        box = dialog.get_content_area()
+        box.set_spacing(8)
+        box.set_border_width(14)
+
+        label = Gtk.Label(label=_("Choose application language:"))
+        label.set_halign(Gtk.Align.START)
+        box.pack_start(label, False, False, 0)
+
+        combo = Gtk.ComboBoxText()
+        options = [
+            ("system", _("System Default")),
+            ("en", "English"),
+            ("pt", "Português"),
+        ]
+        for lang_id, lang_label in options:
+            combo.append(lang_id, lang_label)
+        combo.set_active_id(self.config.language)
+        box.pack_start(combo, False, False, 0)
+
+        hint = Gtk.Label(label=_("Restart the app to apply the new language."))
+        hint.set_halign(Gtk.Align.START)
+        hint.get_style_context().add_class("player-status-subtitle")
+        box.pack_start(hint, False, False, 0)
+
+        dialog.show_all()
+        response = dialog.run()
+        selected = combo.get_active_id()
+        dialog.destroy()
+
+        if response == Gtk.ResponseType.OK and selected in ("system", "en", "pt"):
+            self.config.language = selected
+            self.config.save()
 
     def _on_shortcuts_dialog(self, _action, _param) -> None:
         text = _(

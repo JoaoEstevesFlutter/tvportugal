@@ -24,4 +24,22 @@ except (AttributeError, locale.Error):
 _translation = gettext.translation(
     GETTEXT_DOMAIN, localedir=_locale_dir, fallback=True
 )
-_ = _translation.gettext
+
+
+def set_language(lang: str) -> None:
+    """Switch active translation ('system', 'en', or 'pt')."""
+    global _translation
+    if lang == "en":
+        _translation = gettext.NullTranslations()
+    elif lang == "pt":
+        _translation = gettext.translation(
+            GETTEXT_DOMAIN, localedir=_locale_dir, languages=["pt"], fallback=True
+        )
+    else:
+        _translation = gettext.translation(
+            GETTEXT_DOMAIN, localedir=_locale_dir, fallback=True
+        )
+
+
+def _(message: str) -> str:
+    return _translation.gettext(message)

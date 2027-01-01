@@ -25,6 +25,21 @@ msgstr "Atualizar lista de canais (Ctrl+R)"
 msgid "Playlist Source…"
 msgstr "Origem da Lista…"
 
+msgid "Language…"
+msgstr "Idioma…"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Choose application language:"
+msgstr "Escolha o idioma da aplicação:"
+
+msgid "System Default"
+msgstr "Predefinição do Sistema"
+
+msgid "Restart the app to apply the new language."
+msgstr "Reinicie a aplicação para aplicar o novo idioma."
+
 msgid "Use External mpv Player"
 msgstr "Usar Leitor mpv Externo"
 

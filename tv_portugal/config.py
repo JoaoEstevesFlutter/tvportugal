@@ -33,6 +33,7 @@ class AppConfig:
     paned_position: int = 310
     player_backend: str = "gstreamer"  # "gstreamer" or "mpv"
     last_channel_id: str = ""
+    language: str = "system"  # "system", "en", or "pt"
 
     @classmethod
     def config_path(cls) -> Path:
@@ -72,6 +73,8 @@ class AppConfig:
             cfg.player_backend = raw["player_backend"]
         if isinstance(raw.get("last_channel_id"), str):
             cfg.last_channel_id = raw["last_channel_id"]
+        if raw.get("language") in ("system", "en", "pt"):
+            cfg.language = raw["language"]
         return cfg
 
     def save(self, path: Optional[Path] = None) -> None:

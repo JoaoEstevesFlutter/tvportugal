@@ -11,7 +11,7 @@ from gi.repository import Gio, GLib, Gtk
 
 from . import APP_ID, APP_NAME, APP_VERSION
 from .config import AppConfig
-from .i18n import _
+from .i18n import _, set_language
 from .window import TvPortugalWindow
 
 
@@ -40,6 +40,7 @@ class TvPortugalApplication(Gtk.Application):
     def do_activate(self) -> None:
         if self._window is None:
             config = AppConfig.load()
+            set_language(config.language)
             self._window = TvPortugalWindow(self, config)
             self._window.show_all()
         self._window.present()
