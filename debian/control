@@ -1,0 +1,35 @@
+Source: tv-portugal
+Section: video
+Priority: optional
+Maintainer: João Esteves <joao.esteves@flutter.com>
+Build-Depends: debhelper-compat (= 13),
+               desktop-file-utils,
+               gettext,
+               meson (>= 0.59.0),
+               python3
+Standards-Version: 4.6.2
+Homepage: https://github.com/JoaoEstevesFlutter/tvportugal
+Vcs-Browser: https://github.com/JoaoEstevesFlutter/tvportugal
+Vcs-Git: https://github.com/JoaoEstevesFlutter/tvportugal.git
+
+Package: tv-portugal
+Architecture: all
+Depends: gir1.2-gstreamer-1.0,
+         gir1.2-gtk-3.0,
+         gstreamer1.0-gtk3,
+         gstreamer1.0-libav,
+         gstreamer1.0-plugins-bad,
+         gstreamer1.0-plugins-base,
+         gstreamer1.0-plugins-good,
+         python3,
+         python3-gi,
+         ${misc:Depends}
+Recommends: mpv
+Description: watch free-to-air Portuguese TV channels
+ TV Portugal is a simple, lightweight IPTV player for public free-to-air
+ Portuguese television channels, radio stations and live cameras from the
+ open M3UPT playlist (https://m3upt.com/iptv).
+ .
+ It features embedded GStreamer HLS playback with automatic reconnect,
+ search and category filtering, local favorites, playlist caching, a
+ fullscreen mode, and an optional external mpv backend.

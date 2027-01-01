@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.flatpak-build/
+.flatpak-builder/
+repo/
+build/
+build-locale/
+*.mo
+.idea/

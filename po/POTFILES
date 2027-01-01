@@ -1,0 +1,5 @@
+data/io.github.joaoestevesflutter.tvportugal.desktop
+data/io.github.joaoestevesflutter.tvportugal.metainfo.xml
+tv_portugal/main.py
+tv_portugal/player.py
+tv_portugal/window.py

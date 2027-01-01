@@ -1,0 +1,13 @@
+#!@PYTHON@
+import os
+import sys
+
+PKGDATADIR = '@pkgdatadir@'
+LOCALEDIR = '@localedir@'
+
+os.environ.setdefault('TV_PORTUGAL_LOCALEDIR', LOCALEDIR)
+sys.path.insert(0, PKGDATADIR)
+
+if __name__ == '__main__':
+    from tv_portugal.main import main
+    raise SystemExit(main())

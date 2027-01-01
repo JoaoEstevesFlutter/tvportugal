@@ -1,0 +1,196 @@
+# Portuguese (Portugal) translation for TV Portugal.
+# Copyright (C) 2026 TV Portugal Contributors
+# This file is distributed under the same license as the TV Portugal package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tv-portugal 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/JoaoEstevesFlutter/tv-portugal/issues\n"
+"POT-Creation-Date: 2026-12-22 22:00+0000\n"
+"PO-Revision-Date: 2026-12-22 22:00+0000\n"
+"Last-Translator: TV Portugal Contributors\n"
+"Language-Team: Portuguese <pt@li.org>\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Portuguese Live TV"
+msgstr "TV Portuguesa em Direto"
+
+msgid "Refresh channel list (Ctrl+R)"
+msgstr "Atualizar lista de canais (Ctrl+R)"
+
+msgid "Playlist Source…"
+msgstr "Origem da Lista…"
+
+msgid "Use External mpv Player"
+msgstr "Usar Leitor mpv Externo"
+
+msgid "Keyboard Shortcuts"
+msgstr "Atalhos de Teclado"
+
+msgid "About TV Portugal"
+msgstr "Acerca do TV Portugal"
+
+msgid "Main menu"
+msgstr "Menu principal"
+
+msgid "Toggle fullscreen (F11)"
+msgstr "Alternar ecrã inteiro (F11)"
+
+msgid "Search channels…"
+msgstr "Pesquisar canal…"
+
+msgid "Channel"
+msgstr "Canal"
+
+msgid "Starting…"
+msgstr "A iniciar…"
+
+msgid "Select a channel to start watching"
+msgstr "Selecione um canal para começar a ver"
+
+msgid "Double-click a channel or press Enter to play."
+msgstr "Duplo clique num canal ou prima Enter para reproduzir."
+
+msgid "Live broadcast active"
+msgstr "Emissão em direto ativa"
+
+msgid "Retry"
+msgstr "Tentar novamente"
+
+msgid "Play / Pause (Space)"
+msgstr "Reproduzir / Pausa (Espaço)"
+
+msgid "Stop"
+msgstr "Parar"
+
+msgid "Reconnect stream"
+msgstr "Reconectar emissão"
+
+msgid "Toggle favorite"
+msgstr "Adicionar/remover dos favoritos"
+
+msgid "LIVE"
+msgstr "DIRETO"
+
+msgid "Mute / Unmute (M)"
+msgstr "Silenciar / Ativar som (M)"
+
+msgid "Volume"
+msgstr "Volume"
+
+msgid "All Categories"
+msgstr "Todas as Categorias"
+
+msgid "Favorites"
+msgstr "Favoritos"
+
+msgid "Loading channels…"
+msgstr "A carregar canais…"
+
+#, python-brace-format
+msgid "Offline — showing {count} cached channels"
+msgstr "Sem ligação — a mostrar {count} canais em cache"
+
+#, python-brace-format
+msgid "Failed to load playlist: {error}"
+msgstr "Erro ao carregar lista: {error}"
+
+#, python-brace-format
+msgid "{count} cached channels"
+msgstr "{count} canais em cache"
+
+#, python-brace-format
+msgid "{count} channels loaded"
+msgstr "{count} canais carregados"
+
+msgid "Playing in external mpv window"
+msgstr "A reproduzir numa janela externa do mpv"
+
+msgid "External mpv"
+msgstr "mpv externo"
+
+msgid "No media backend is available."
+msgstr "Nenhum motor de reprodução está disponível."
+
+msgid "Connecting…"
+msgstr "A ligar…"
+
+msgid "Connecting to stream…"
+msgstr "A ligar à emissão…"
+
+msgid "Paused"
+msgstr "Em pausa"
+
+msgid "Loading stream…"
+msgstr "A carregar emissão…"
+
+msgid "Reconnecting…"
+msgstr "A reconectar…"
+
+msgid "Stopped"
+msgstr "Parado"
+
+msgid "Playback error"
+msgstr "Erro de reprodução"
+
+#, python-brace-format
+msgid "Buffering {percent}%…"
+msgstr "A carregar buffer {percent}%…"
+
+msgid "Playlist Source"
+msgstr "Origem da Lista"
+
+msgid "Reset Default"
+msgstr "Repor Padrão"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Enter an M3U/M3U8 playlist URL (HTTP or HTTPS):"
+msgstr "Introduza um URL de lista M3U/M3U8 (HTTP ou HTTPS):"
+
+msgid ""
+"Ctrl+F — Search channels\n"
+"Ctrl+R / F5 — Refresh playlist\n"
+"Double-click / Enter — Play channel\n"
+"Space — Play / Pause\n"
+"M — Mute / Unmute\n"
+"F / F11 — Toggle fullscreen\n"
+"Esc — Exit fullscreen\n"
+"Ctrl+Q — Quit"
+msgstr ""
+"Ctrl+F — Pesquisar canais\n"
+"Ctrl+R / F5 — Atualizar lista\n"
+"Duplo clique / Enter — Reproduzir canal\n"
+"Espaço — Reproduzir / Pausa\n"
+"M — Silenciar / Ativar som\n"
+"F / F11 — Alternar ecrã inteiro\n"
+"Esc — Sair do ecrã inteiro\n"
+"Ctrl+Q — Sair"
+
+msgid "Simple IPTV player for public free-to-air Portuguese channels."
+msgstr "Leitor IPTV simples para canais públicos portugueses em sinal aberto."
+
+msgid "GStreamer playbin element is not available."
+msgstr "O elemento playbin do GStreamer não está disponível."
+
+#, python-brace-format
+msgid "Stream interrupted. Reconnecting ({attempt}/{total})…"
+msgstr "Emissão interrompida. A reconectar ({attempt}/{total})…"
+
+msgid "Unable to start playback for this channel."
+msgstr "Não foi possível iniciar a reprodução deste canal."
+
+msgid "Unknown playback error."
+msgstr "Erro de reprodução desconhecido."
+
+#, python-brace-format
+msgid "Could not play stream: {error}"
+msgstr "Não foi possível reproduzir a emissão: {error}"

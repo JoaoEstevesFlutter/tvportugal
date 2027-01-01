@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 TV Portugal Contributors -->
+<component type="desktop-application">
+  <id>io.github.joaoestevesflutter.tvportugal</id>
+
+  <name>TV Portugal</name>
+  <summary>Watch free-to-air Portuguese TV channels</summary>
+  <summary xml:lang="pt">Ver canais de televisão portugueses em sinal aberto</summary>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <developer id="io.github.joaoestevesflutter">
+    <name>TV Portugal Contributors</name>
+  </developer>
+
+  <description>
+    <p>
+      TV Portugal is a simple, lightweight desktop IPTV player designed for
+      watching public free-to-air Portuguese television channels, radio
+      stations, and live cameras from the open M3UPT playlist.
+    </p>
+    <ul>
+      <li>Embedded video playback powered by GStreamer with automatic reconnect</li>
+      <li>Instant search and category filtering (TV, Radio, News, Beachcams, and more)</li>
+      <li>Favorite channels saved locally across sessions</li>
+      <li>Playlist caching for fast startup and offline browsing</li>
+      <li>Fullscreen mode, volume controls, and keyboard shortcuts</li>
+      <li>Support for custom M3U/M3U8 playlist URLs</li>
+      <li>Available in English and Portuguese</li>
+    </ul>
+    <p xml:lang="pt">
+      O TV Portugal é um leitor IPTV simples e leve para ver canais públicos
+      portugueses em sinal aberto, estações de rádio e câmaras em direto a
+      partir da lista aberta M3UPT.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">io.github.joaoestevesflutter.tvportugal.desktop</launchable>
+
+  <url type="homepage">https://github.com/JoaoEstevesFlutter/tvportugal</url>
+  <url type="bugtracker">https://github.com/JoaoEstevesFlutter/tvportugal/issues</url>
+  <url type="vcs-browser">https://github.com/JoaoEstevesFlutter/tvportugal</url>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#d6f0de</color>
+    <color type="primary" scheme_preference="dark">#6e1b22</color>
+  </branding>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>TV Portugal playing a live Portuguese channel</caption>
+      <image>https://raw.githubusercontent.com/JoaoEstevesFlutter/tvportugal/v1.0.0/data/screenshots/main-window.png</image>
+    </screenshot>
+  </screenshots>
+
+  <categories>
+    <category>AudioVideo</category>
+    <category>TV</category>
+    <category>Video</category>
+  </categories>
+
+  <keywords>
+    <keyword>iptv</keyword>
+    <keyword>portugal</keyword>
+    <keyword>television</keyword>
+    <keyword>m3u8</keyword>
+    <keyword>streaming</keyword>
+  </keywords>
+
+  <content_rating type="oars-1.1" />
+
+  <requires>
+    <display_length compare="ge">640</display_length>
+  </requires>
+
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+
+  <releases>
+    <release version="1.0.0" date="2026-12-22">
+      <description>
+        <p>Initial release of TV Portugal.</p>
+        <ul>
+          <li>Loads the public M3UPT playlist automatically with local caching</li>
+          <li>Built-in GStreamer HLS playback with automatic reconnect</li>
+          <li>Search, category filtering, favorites, fullscreen, and shortcuts</li>
+          <li>English and Portuguese translations</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

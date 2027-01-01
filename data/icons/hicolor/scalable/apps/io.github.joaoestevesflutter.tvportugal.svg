@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d444d"/>
+      <stop offset="100%" stop-color="#22272e"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="ptGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2ea043"/>
+      <stop offset="100%" stop-color="#196c2e"/>
+    </linearGradient>
+    <linearGradient id="ptRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e5534b"/>
+      <stop offset="100%" stop-color="#b62324"/>
+    </linearGradient>
+    <linearGradient id="playGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dce3ea"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft drop shadow -->
+  <rect x="10" y="20" width="108" height="86" rx="20" fill="#000000" opacity="0.22"/>
+
+  <!-- Modern rounded TV chassis -->
+  <rect x="10" y="16" width="108" height="86" rx="20" fill="url(#frameGrad)"/>
+  <rect x="10.5" y="16.5" width="107" height="85" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Inner display -->
+  <rect x="18" y="24" width="92" height="70" rx="13" fill="url(#screenGrad)"/>
+
+  <!-- Portuguese flag accent strip along left/bottom-left of screen -->
+  <path d="M18 37 C18 29.8 23.8 24 31 24 L46 24 L46 94 L31 94 C23.8 94 18 88.2 18 81 Z" fill="url(#ptGreen)" opacity="0.92"/>
+  <path d="M46 24 L97 24 C104.2 24 110 29.8 110 37 L110 81 C110 88.2 104.2 94 97 94 L46 94 Z" fill="url(#ptRed)" opacity="0.88"/>
+
+  <!-- Subtle dark vignette over screen for contrast -->
+  <rect x="18" y="24" width="92" height="70" rx="13" fill="#0d1117" opacity="0.32"/>
+
+  <!-- Glossy top highlight -->
+  <path d="M22 35 C22 29 27 25 33 25 L95 25 C101 25 106 29 106 35 L106 43 C82 50 46 50 22 43 Z" fill="#ffffff" opacity="0.09"/>
+
+  <!-- Gold emblem ring + crisp play triangle -->
+  <circle cx="64" cy="59" r="20" fill="#0d1117" fill-opacity="0.45" stroke="#f0b429" stroke-width="3.5"/>
+  <path d="M58 48.5 L76.5 59 L58 69.5 Z" fill="url(#playGrad)"/>
+
+  <!-- Minimalist stand -->
+  <rect x="52" y="102" width="24" height="6" rx="2" fill="#30363d"/>
+  <rect x="38" y="108" width="52" height="6" rx="3" fill="#21262d"/>
+</svg>
